@@ -91,7 +91,7 @@ export function HeritageSareeFeature({ onShopSarees, onOpenAppointment }: Herita
           <div className="grid grid-cols-12 gap-4 items-end">
             <div className="col-span-7 aspect-[3/4] overflow-hidden bg-[#E8DDD1]">
               <img
-                src="/images/prod-champagne-organza.jpg"
+                src="./images/prod-champagne-organza.jpg"
                 alt="Hand-embroidered Champagne Organza Saree"
                 loading="lazy"
                 className="w-full h-full object-cover object-top"
@@ -99,7 +99,7 @@ export function HeritageSareeFeature({ onShopSarees, onOpenAppointment }: Herita
             </div>
             <div className="col-span-5 aspect-[3/4] overflow-hidden bg-[#E8DDD1] mb-6 shadow-lg border-4 border-[#FAF8F5]">
               <img
-                src="/images/editorial-craft.jpg"
+                src="./images/editorial-craft.jpg"
                 alt="Karigar hand embroidery detail"
                 loading="lazy"
                 className="w-full h-full object-cover"
@@ -362,7 +362,7 @@ export function JournalAndFlagship({ onOpenAppointment }: { onOpenAppointment: (
         <div className="bg-[#231F20] text-[#FAF8F5] grid grid-cols-1 lg:grid-cols-12 overflow-hidden">
           <div className="lg:col-span-7 relative min-h-[340px] lg:min-h-[460px]">
             <img
-              src="/images/atelier-store.jpg"
+              src="./images/atelier-store.jpg"
               alt="Ravali Rao Design Flagship Couture Atelier"
               loading="lazy"
               className="w-full h-full object-cover"

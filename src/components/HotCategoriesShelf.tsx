@@ -28,7 +28,7 @@ const HOT_TABS: HotCategoryTab[] = [
     id: 'top-picks',
     label: 'Top Picks',
     badge: 'HOT',
-    thumb: '/images/prod-pink-saree.jpg',
+    thumb: './images/prod-pink-saree.jpg',
     productIds: [
       'prod-pink-zareen',
       'prod-alice-lehenga',
@@ -41,37 +41,37 @@ const HOT_TABS: HotCategoryTab[] = [
   {
     id: 'chiffon-sarees',
     label: 'Chiffon Sarees',
-    thumb: '/images/prod-champagne-organza.jpg',
+    thumb: './images/prod-champagne-organza.jpg',
     filterCategory: 'sarees',
   },
   {
     id: 'bridal-lehengas',
     label: 'Bridal Lehengas',
-    thumb: '/images/prod-alice-lehenga.jpg',
+    thumb: './images/prod-alice-lehenga.jpg',
     filterCategory: 'lehengas',
   },
   {
     id: 'haldi-festive',
     label: 'Haldi & Kurtas',
-    thumb: '/images/prod-haldi-kurta.jpg',
+    thumb: './images/prod-haldi-kurta.jpg',
     filterCategory: 'kurta-sets',
   },
   {
     id: 'bridesmaid',
     label: 'Bridesmaid',
-    thumb: '/images/prod-mint-sharara.jpg',
+    thumb: './images/prod-mint-sharara.jpg',
     filterCategory: 'bridesmaid',
   },
   {
     id: 'summer-pret',
     label: 'Resort Pret',
-    thumb: '/images/prod-lavender-coord.jpg',
+    thumb: './images/prod-lavender-coord.jpg',
     filterCategory: 'summer-pret',
   },
   {
     id: 'express-48h',
     label: '48-Hr Express',
-    thumb: '/images/prod-red-anargul.jpg',
+    thumb: './images/prod-red-anargul.jpg',
     readyOnly: true,
   },
 ];

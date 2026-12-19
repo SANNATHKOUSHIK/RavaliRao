@@ -9,7 +9,7 @@ export const HERO_SLIDES = [
       'Weightless pure chiffons, hand-embroidered zardozi florals, and sunlit pastels sculpted for destination celebrations.',
     ctaLabel: 'Explore Sarees & Couture',
     filterCategory: 'sarees' as const,
-    image: '/images/hero-magic.jpg',
+    image: './images/hero-magic.jpg',
   },
   {
     id: 'garden-by-the-sea',
@@ -19,7 +19,7 @@ export const HERO_SLIDES = [
       'Ethereal organza lehengas, scalloped pearls, and breezy silhouettes crafted for coastal pheras and sundowner soirées.',
     ctaLabel: 'Shop Festive Lehengas',
     filterCategory: 'lehengas' as const,
-    image: '/images/hero-garden.jpg',
+    image: './images/hero-garden.jpg',
   },
 ];
 
@@ -29,42 +29,42 @@ export const CATEGORY_STRIP = [
     sublabel: 'Ships in 48 hrs',
     filter: 'all' as const,
     readyOnly: true,
-    image: '/images/prod-pink-saree.jpg',
+    image: './images/prod-pink-saree.jpg',
   },
   {
     label: 'Chiffon Sarees',
     sublabel: 'Signature Drapes',
     filter: 'sarees' as const,
     readyOnly: false,
-    image: '/images/prod-champagne-organza.jpg',
+    image: './images/prod-champagne-organza.jpg',
   },
   {
     label: 'Pastel Lehengas',
     sublabel: 'Bridal & Guest',
     filter: 'lehengas' as const,
     readyOnly: false,
-    image: '/images/prod-alice-lehenga.jpg',
+    image: './images/prod-alice-lehenga.jpg',
   },
   {
     label: 'Kurta Sets',
     sublabel: 'Haldi & Festive',
     filter: 'kurta-sets' as const,
     readyOnly: false,
-    image: '/images/prod-haldi-kurta.jpg',
+    image: './images/prod-haldi-kurta.jpg',
   },
   {
     label: 'Summer Pret',
     sublabel: 'Resort Co-ords',
     filter: 'summer-pret' as const,
     readyOnly: false,
-    image: '/images/prod-lavender-coord.jpg',
+    image: './images/prod-lavender-coord.jpg',
   },
   {
     label: 'Bridesmaid Edit',
     sublabel: 'Curated Looks',
     filter: 'bridesmaid' as const,
     readyOnly: false,
-    image: '/images/prod-mint-sharara.jpg',
+    image: './images/prod-mint-sharara.jpg',
   },
 ];
 
@@ -83,7 +83,7 @@ export const PRODUCTS: Product[] = [
     craftsmanship: '140 hours of Aari, Resham & Freshwater Pearl Handwork',
     deliveryWindow: 'Ships in 48 Hours (Ready to Ship)',
     blouseIncluded: true,
-    images: ['/images/prod-pink-saree.jpg', '/images/editorial-craft.jpg'],
+    images: ['./images/prod-pink-saree.jpg', './images/editorial-craft.jpg'],
     colors: [
       { name: 'Dusty Rose', hex: '#D9A7A7' },
       { name: 'Ivory Mist', hex: '#EFE9E1' },
@@ -110,7 +110,7 @@ export const PRODUCTS: Product[] = [
     craftsmanship: '220 hours of French Knots, Zardozi & Cut-Dana',
     deliveryWindow: 'Made to Order • 3–4 Weeks',
     blouseIncluded: true,
-    images: ['/images/prod-alice-lehenga.jpg', '/images/hero-garden.jpg'],
+    images: ['./images/prod-alice-lehenga.jpg', './images/hero-garden.jpg'],
     colors: [
       { name: 'Ivory Sage', hex: '#D5DEC9' },
       { name: 'Blush Cream', hex: '#EAD7CE' },
@@ -137,7 +137,7 @@ export const PRODUCTS: Product[] = [
     craftsmanship: '185 hours of Gota Patti, Dori & Kasab Embroidery',
     deliveryWindow: 'Ships in 48 Hours (Ready to Ship)',
     blouseIncluded: true,
-    images: ['/images/prod-red-anargul.jpg', '/images/editorial-craft.jpg'],
+    images: ['./images/prod-red-anargul.jpg', './images/editorial-craft.jpg'],
     colors: [
       { name: 'Vermilion Rose', hex: '#B93E3E' },
       { name: 'Sindoor Crimson', hex: '#982B2B' },
@@ -165,7 +165,7 @@ export const PRODUCTS: Product[] = [
     craftsmanship: '160 hours of Micro-Crystal, Cut-Pipe & Sequin Work',
     deliveryWindow: 'Ships in 48 Hours (Ready to Ship)',
     blouseIncluded: true,
-    images: ['/images/prod-blue-saree.jpg', '/images/hero-magic.jpg'],
+    images: ['./images/prod-blue-saree.jpg', './images/hero-magic.jpg'],
     colors: [
       { name: 'Powder Ice Blue', hex: '#BFD4E2' },
       { name: 'Moonlight Silver', hex: '#D6DCE0' },
@@ -192,7 +192,7 @@ export const PRODUCTS: Product[] = [
     craftsmanship: '95 hours of Ivory Resham & Pearl Sitara Work',
     deliveryWindow: 'Ships in 48 Hours (Ready to Ship)',
     blouseIncluded: false,
-    images: ['/images/prod-haldi-kurta.jpg', '/images/editorial-craft.jpg'],
+    images: ['./images/prod-haldi-kurta.jpg', './images/editorial-craft.jpg'],
     colors: [
       { name: 'Butter Sunbeam', hex: '#F3D98B' },
       { name: 'Ivory Petal', hex: '#F5EFE6' },
@@ -219,7 +219,7 @@ export const PRODUCTS: Product[] = [
     craftsmanship: '120 hours of Real Mirror, Dori & Pearl Tassels',
     deliveryWindow: 'Ships in 48 Hours (Ready to Ship)',
     blouseIncluded: false,
-    images: ['/images/prod-mint-sharara.jpg', '/images/hero-garden.jpg'],
+    images: ['./images/prod-mint-sharara.jpg', './images/hero-garden.jpg'],
     colors: [
       { name: 'Pistachio Mint', hex: '#B9D6C2' },
       { name: 'Seafoam Sage', hex: '#9EC0AC' },
@@ -246,7 +246,7 @@ export const PRODUCTS: Product[] = [
     craftsmanship: '130 hours of Gold Zari, Sequins & Nakshi Handwork',
     deliveryWindow: 'Made to Order • 2–3 Weeks',
     blouseIncluded: true,
-    images: ['/images/prod-champagne-organza.jpg', '/images/editorial-craft.jpg'],
+    images: ['./images/prod-champagne-organza.jpg', './images/editorial-craft.jpg'],
     colors: [
       { name: 'Champagne Gold', hex: '#DFC9A6' },
       { name: 'Warm Sand', hex: '#D8C2B0' },
@@ -273,7 +273,7 @@ export const PRODUCTS: Product[] = [
     craftsmanship: '75 hours of Tonal Thread & Micro-Beading',
     deliveryWindow: 'Ships in 48 Hours (Ready to Ship)',
     blouseIncluded: false,
-    images: ['/images/prod-lavender-coord.jpg', '/images/hero-magic.jpg'],
+    images: ['./images/prod-lavender-coord.jpg', './images/hero-magic.jpg'],
     colors: [
       { name: 'Pastel Lilac', hex: '#CBBAD8' },
       { name: 'Powder Mauve', hex: '#D6BFC8' },
@@ -293,25 +293,25 @@ export const OCCASION_CARDS = [
     title: 'Haldi Sunbeams',
     subtitle: 'Chanderi anarkalis & sunlit yellows',
     occasion: 'haldi' as const,
-    image: '/images/prod-haldi-kurta.jpg',
+    image: './images/prod-haldi-kurta.jpg',
   },
   {
     title: 'Mehendi Gardens',
     subtitle: 'Pastel shararas & botanical lehengas',
     occasion: 'mehendi' as const,
-    image: '/images/prod-mint-sharara.jpg',
+    image: './images/prod-mint-sharara.jpg',
   },
   {
     title: 'Cocktail & Sangeet',
     subtitle: 'Crystal georgettes & draped capes',
     occasion: 'cocktail' as const,
-    image: '/images/prod-blue-saree.jpg',
+    image: './images/prod-blue-saree.jpg',
   },
   {
     title: 'Bridal Trousseau',
     subtitle: 'Heirloom chiffons & vermilion weaves',
     occasion: 'trousseau' as const,
-    image: '/images/prod-red-anargul.jpg',
+    image: './images/prod-red-anargul.jpg',
   },
 ];
 
@@ -334,7 +334,7 @@ export const TESTIMONIALS: Testimonial[] = [
     quote:
       'The chiffon draped like liquid air. I had a bespoke blouse fitting at the atelier, and the fit arrived flawless on the very first try.',
     rating: 5,
-    avatarImage: '/images/prod-pink-saree.jpg',
+    avatarImage: './images/prod-pink-saree.jpg',
   },
   {
     id: 'test-2',
@@ -345,7 +345,7 @@ export const TESTIMONIALS: Testimonial[] = [
     quote:
       'Every guest asked where my lehenga was from. The pastel sage embroidery looked extraordinary in natural afternoon light, and shipping to London took just 5 days.',
     rating: 5,
-    avatarImage: '/images/prod-alice-lehenga.jpg',
+    avatarImage: './images/prod-alice-lehenga.jpg',
   },
   {
     id: 'test-3',
@@ -356,7 +356,7 @@ export const TESTIMONIALS: Testimonial[] = [
     quote:
       'Subtle sparkle without ever feeling heavy. Visiting the Ravali Rao Design atelier felt warm, personal, and deeply attentive to every finishing detail.',
     rating: 5,
-    avatarImage: '/images/prod-blue-saree.jpg',
+    avatarImage: './images/prod-blue-saree.jpg',
   },
 ];
 
@@ -369,7 +369,7 @@ export const EDITORIAL_STORIES: EditorialStory[] = [
       'Why pure viscose chiffon remains the soul of our summer atelier—and how master karigars balance delicate pearl zardozi on featherlight weaves.',
     readTime: '4 min read',
     date: 'Atelier Journal',
-    image: '/images/editorial-craft.jpg',
+    image: './images/editorial-craft.jpg',
     content: [
       'True pure chiffon behaves like water on an embroidery frame—stretch it a millimeter too tightly and the weave loses its signature fluid bounce; leave it too slack and fine resham stitches ripple.',
       'At the Ravali Rao Design workshop, every signature saree begins with custom-dyed mineral pastel baths before being stretched across seasoned wooden addas. Master artisans spend between 120 and 180 hours placing micro-pearls, French knots, and tonal silk threads.',
@@ -384,7 +384,7 @@ export const EDITORIAL_STORIES: EditorialStory[] = [
       'From sunlit haldi Chanderi sets to crystal-kissed cocktail drapes—how to pack five unforgettable looks into one carry-on.',
     readTime: '5 min read',
     date: 'Trousseau Edit',
-    image: '/images/hero-garden.jpg',
+    image: './images/hero-garden.jpg',
     content: [
       'Modern destination weddings span sunlit coastal brunches, breezy terrace mehendis, and candlelit heritage dinners. Heavy stiff velvets are giving way to breathable raw silks, tissue organzas, and pure chiffons.',
       'Start with one statement vermilion or sage lehenga for the ceremony, add two versatile pastel sarees with interchangeable blouses, and anchor daytime events with an effortlessly packable draped co-ord.',
@@ -398,7 +398,7 @@ export const EDITORIAL_STORIES: EditorialStory[] = [
       'Step inside the Ravali Rao Design salon—limewash travertine arches, bespoke blouse fittings, and private bridal styling consultations.',
     readTime: '3 min read',
     date: 'Boutique Notes',
-    image: '/images/atelier-store.jpg',
+    image: './images/atelier-store.jpg',
     content: [
       'Designed as an oasis away from city rush, the Ravali Rao Design flagship invites brides, bridesmaids, and families to experience fabrics in natural daylight.',
       'When you visit our salon for a private styling appointment, our stylists guide every color customisation, hemline length, and blouse silhouette.',

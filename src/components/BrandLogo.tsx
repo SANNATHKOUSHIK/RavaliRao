@@ -22,7 +22,7 @@ export function BrandLogo({
         className={`${imgSize} rounded-sm overflow-hidden border border-[#D4A393]/60 shadow-xs bg-[#DFB4A5] shrink-0 flex items-center justify-center`}
       >
         <img
-          src="/images/ravali-logo.png"
+          src="./images/ravali-logo.png"
           alt="Ravali Rao Design Monogram"
           className="w-full h-full object-cover object-center"
         />
