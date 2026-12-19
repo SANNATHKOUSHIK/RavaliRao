@@ -55,7 +55,6 @@ export function CategoryStrip({ onSelectCategory }: CategoryStripProps) {
               <img
                 src={item.image}
                 alt={item.label}
-                loading="lazy"
                 className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
               />
               {item.readyOnly && (
@@ -93,7 +92,6 @@ export function HeritageSareeFeature({ onShopSarees, onOpenAppointment }: Herita
               <img
                 src="./images/prod-champagne-organza.jpg"
                 alt="Hand-embroidered Champagne Organza Saree"
-                loading="lazy"
                 className="w-full h-full object-cover object-top"
               />
             </div>
@@ -101,7 +99,6 @@ export function HeritageSareeFeature({ onShopSarees, onOpenAppointment }: Herita
               <img
                 src="./images/editorial-craft.jpg"
                 alt="Karigar hand embroidery detail"
-                loading="lazy"
                 className="w-full h-full object-cover"
               />
             </div>
@@ -205,7 +202,6 @@ export function OccasionGrid({ onSelectOccasion }: OccasionGridProps) {
             <img
               src={card.image}
               alt={card.title}
-              loading="lazy"
               className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#1E1916]/80 via-[#1E1916]/15 to-transparent" />
@@ -331,8 +327,7 @@ export function JournalAndFlagship({ onOpenAppointment }: { onOpenAppointment: (
                 <img
                   src={story.image}
                   alt={story.title}
-                  loading="lazy"
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
                 />
               </div>
               <div className="flex items-center gap-2 text-[10px] uppercase tracking-[0.2em] text-[#B88B72] mb-1.5">
@@ -364,7 +359,6 @@ export function JournalAndFlagship({ onOpenAppointment }: { onOpenAppointment: (
             <img
               src="./images/atelier-store.jpg"
               alt="Ravali Rao Design Flagship Couture Atelier"
-              loading="lazy"
               className="w-full h-full object-cover"
             />
           </div>

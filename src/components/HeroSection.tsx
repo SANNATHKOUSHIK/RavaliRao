@@ -21,7 +21,10 @@ export function HeroSection({ onExploreCollection, onOpenAppointment }: HeroSect
   const current = HERO_SLIDES[activeSlide];
 
   return (
-    <section id="top" className="relative h-[78vh] min-h-[540px] max-h-[820px] w-full overflow-hidden bg-[#E8DDD1]">
+    <section
+      id="top"
+      className="relative w-full h-[560px] sm:h-[640px] lg:h-[min(84vh,880px)] min-h-[540px] overflow-hidden bg-[#2A221E]"
+    >
       {HERO_SLIDES.map((slide, idx) => (
         <div
           key={slide.id}
@@ -32,16 +35,14 @@ export function HeroSection({ onExploreCollection, onOpenAppointment }: HeroSect
           <img
             src={slide.image}
             alt={slide.title}
-            className={`w-full h-full object-cover object-center transition-transform duration-[7000ms] ease-out ${
-              idx === activeSlide ? 'scale-105' : 'scale-100'
-            }`}
+            className="w-full h-full object-cover object-[50%_6%]"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#1E1916]/75 via-[#1E1916]/25 to-[#1E1916]/10" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#1E1916]/80 via-[#1E1916]/20 to-transparent" />
         </div>
       ))}
 
       {/* Editorial Copy Overlay */}
-      <div className="relative z-20 h-full max-w-[1440px] mx-auto px-6 sm:px-12 pb-14 sm:pb-20 flex flex-col justify-end">
+      <div className="relative z-20 h-full max-w-[1440px] mx-auto px-6 sm:px-12 pb-10 sm:pb-14 flex flex-col justify-end">
         <div className="max-w-2xl text-[#FAF8F5]">
           <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.28em] text-[#F3E5D8] mb-3">
             <Sparkles className="w-3.5 h-3.5 text-[#E5C6B0]" />

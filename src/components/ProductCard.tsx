@@ -40,7 +40,6 @@ export function ProductCard({
           <img
             src={product.images[0]}
             alt={product.title}
-            loading="lazy"
             className={`absolute inset-0 w-full h-full object-cover object-top transition-all duration-700 ${
               hovered && secondaryImage !== product.images[0]
                 ? 'opacity-0 scale-105'
@@ -51,8 +50,7 @@ export function ProductCard({
             <img
               src={secondaryImage}
               alt={`${product.title} alternate detail`}
-              loading="lazy"
-              className={`absolute inset-0 w-full h-full object-cover object-center transition-all duration-700 ${
+              className={`absolute inset-0 w-full h-full object-cover object-top transition-all duration-700 ${
                 hovered ? 'opacity-100 scale-105' : 'opacity-0 scale-100'
               }`}
             />

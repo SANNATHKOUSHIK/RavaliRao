@@ -125,11 +125,11 @@ export function HotCategoriesShelf({
   return (
     <section
       id="hot-categories"
-      className="relative bg-gradient-to-b from-[#F3EDE6] via-[#F7F3EE] to-[#FAF8F5] pt-8 pb-10 sm:pt-12 sm:pb-14 border-b border-[#E6DACB] scroll-mt-32"
+      className="relative bg-[#EFE7DD] pt-5 pb-10 sm:pt-7 sm:pb-12 border-b border-[#DFD2C3] scroll-mt-32"
     >
       <div className="max-w-[1440px] mx-auto px-3 sm:px-8">
         {/* Editorial Header Banner inside the Hot Categories Zone */}
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6 px-1">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-4 px-1">
           <div>
             <div className="inline-flex items-center gap-1.5 text-[10px] uppercase tracking-[0.26em] text-[#8A7D74] font-medium">
               <Flame className="w-3.5 h-3.5 text-[#B88B72] fill-[#B88B72]" />
